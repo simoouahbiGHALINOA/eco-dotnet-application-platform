@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-dotnet-application-platform",
+  "iv": "fee9NJaeVSRqYWHb",
+  "authTag": "oMpkWIEc3Pi6ZFRBBRYBgg",
+  "ciphertext": "TmREJP0Yp1QBZeBjdGZXbKO0TgwXdqcpkDyKNiIVX4Uama7xMOwwes-2-qXeECiA8ciXYvcT54SV4JvfJfo6-I5XWYEkXzqXjALRIM-53p9YZjgqNI2D38I-fV6ofirx8rj12XzBZyF5o5biLiMf0ephqF8d2X8JtQwcJu-v7Rk6XSpo2Il5uoSULv8dxVuU5f65eWVi7JncFsDHG3FT4tqxbS4BkBAjo1MnOacbhrxUCm0KERqV0974K_AIDV7fX71wG2vgOUskXqORIsstsBX0cQeGaTfHaDZxKVbccAMQ2Y3y4Jo-6YgllHLvRw-hKPDUiLQFCkWgGHbrJHjpIK3oq9trUhSkHZP8Trb4PzkthvKGirjdR0-7hOsu9r6k9izvUQJFmuZgFInj1puckVAvBf8DikgSGqtQHQ2nsYtMhwlKO6p5PNmukGSoRh3nUMXKqRyOKOPUbb1Bv2XqpN08qeqMP15JoX0-prdLn7Pv6IXAkHClFgeLZ14ctQdVTXAAxbaCqvipmwKOk6PFdsVkFHZw4-Ob_s5peHK7w2iHl_Nb-JgM97oo5iUQlgfwUS8hxEQrAnC0fw520aYSj8C7cmrhfr15uisK-kTDKBkta8ehzl35xIP8XXv-GWlAg_NhTBR-Rz6sJbr_yH1Z3Z00RhkvHLYCJyXa-nNzgxxdEKMHI3BEk9pZFshthYwoy-a6LXVJybY6kYnDtQ-EEUmpIyPB1x1c9oArbKDrD9XcV9ynVlIgMrwRmpW85RnelsmVH7ABsDkwMWS9lv5a6eJFlg",
+  "encryptedAt": "2026-12-11T06:32:47.625Z"
+}
