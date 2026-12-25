@@ -1,5 +1,5 @@
 {
-  "name": "eco-dotnet-application-platform",
+  "name": "@eco/dotnet-application-platform",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
